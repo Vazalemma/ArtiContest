@@ -1,0 +1,9 @@
+level: "Congratulation" by ArtiContest
+
+code:
+1) xxxxxxx = Name of the person who won the contest
+2) yyyyyyy = Replace all non-letter characters with "o"
+3) {code} = yyyyyyy
+
+next:
+vaza.atspace.tv/ArtiContest/{code}

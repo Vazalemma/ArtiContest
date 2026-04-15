@@ -1,0 +1,26 @@
+level: "Terraria" by Vasalemma's Tests
+
+code:
+1) xxx = Name of the only type of enemy in that level
+2) y = The amount of xxx in that level
+3) zzz = Every letter of xxx raised by y (e.g. ABCD, 3 = DEFG) (Caesar Cipher)
+4) {code} = zzz
+
+next:
+vaza.atspace.tv/ArtiContest/{code}
+
+
+
+
+Caesar Cipher example:
+xxxx = fish
+y = 5
+
+0 -> f i s h
+1 -> g j t i
+2 -> h k u j
+3 -> i l v k
+4 -> j m w l
+5 -> k n x m
+
+zzzz = knxm

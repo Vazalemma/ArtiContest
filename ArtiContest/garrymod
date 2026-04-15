@@ -1,0 +1,9 @@
+level: "Prop Hunt" by vasalemma
+
+code:
+1) xx = the amount of "legit" (prop-based, non-cheaty) hiding spots in that level
+2) yyyyyy = xx * 4567 (multiply)
+3) {code} = yyyyyy
+
+next:
+vaza.atspace.tv/ArtiContest/{code}

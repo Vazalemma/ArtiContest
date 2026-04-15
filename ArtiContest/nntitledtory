@@ -1,0 +1,9 @@
+level: "Outta Space 3" by Black Thunder
+
+code:
+1) xxxxxxxxx = the name of the final (fifth) challenge in that level
+2) yyyyyyy = Remove letter "A" and "a" from x
+3) {code} = yyyyyyy
+
+next:
+vaza.atspace.tv/ArtiContest/{code}

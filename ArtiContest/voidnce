@@ -1,0 +1,10 @@
+level: "My Alphabeth" by trapMaker
+
+code:
+1) xxxx = All the letters in that level that have a mine placed in them (in alphabetical order)
+2) yyyyyyy = Add the letters "h, m, s" to xxxx
+3) zzzzzzz = yyyyyyy in alphabetical order
+4) {code} = zzzzzzz
+
+next:
+vaza.atspace.tv/ArtiContest/{code}

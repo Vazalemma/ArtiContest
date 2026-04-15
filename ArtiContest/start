@@ -1,0 +1,33 @@
+Welcome to Artifact Contest #5!
+
+The winner of this contest will receive the location of the artifact!
+
+Your goal here is to:
+   - Go through a set of levels
+   - Solve their puzzles
+
+On every page, you get:
+   - level -> the next puzzle has something to do with this level
+   - code -> a puzzle you need to solve to get the answer
+   - next -> the next page you need go to for progression
+
+Your first challenge:
+vaza.atspace.tv/ArtiContest/garrymod
+
+Good luck!
+
+
+
+
+
+
+
+Example:
+   level = "Newbieland 2" by Jiggmin
+   code = 1) x = the amount of brick blocks in that level
+	     (x = 6)
+	  2) yyyy = (x * 666) + 4
+	     (yyyy = (6 * 666) + 4 = 3996 + 4 = 4000)
+	  3) {code} = yyyy
+   next = vaza.atspace.tv/ArtiContest/4000
+   (ignore the brackets)

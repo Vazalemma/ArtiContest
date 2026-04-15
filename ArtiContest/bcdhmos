@@ -1,0 +1,9 @@
+level: "Kamek's Tower 1-4" by VazaLemmA
+
+code:
+1) xx = the amount of mines in the level
+2) yyyyy = ((xx * xx) + xx) * xx (multiply, add, multiply)
+3) {code} = yyyyy
+
+next:
+vaza.atspace.tv/ArtiContest/{code}

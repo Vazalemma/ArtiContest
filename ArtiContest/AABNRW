@@ -1,0 +1,9 @@
+level: "Touhou 1: The Imprisoned Santa" by vasalemma
+
+code:
+1) xxxxxxxxxx = all the letters of the alphabet that Santa DOESN'T use at the end of the level
+2) yyyyyyyyyy = xxxxxxxxxx in alphabetical order
+3) {code} = yyyyyyyyyy
+
+next:
+vaza.atspace.tv/ArtiContest/{code}

@@ -1,0 +1,9 @@
+level: "Ice Castle" by Ice Castle
+
+code:
+1) xxxxxxxxxxxxxxxxx = source of the idea for that level (name of that game, found in level description)
+2) yyyyyyyyyyyy = remove all spaces and capital letters from x
+3) {code} = y
+
+next:
+vaza.atspace.tv/ArtiContest/{code}

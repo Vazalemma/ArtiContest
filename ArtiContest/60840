@@ -1,0 +1,9 @@
+level: "Demo 2" by PR2 People
+
+code:
+1) xxxxx = Name of the person who the beginning house belongs to
+2) yyyyy = xxxxx in reverse alphabetical order (all non-capital)
+3) {code} = yyyyy
+
+next:
+vaza.atspace.tv/ArtiContest/{code}
